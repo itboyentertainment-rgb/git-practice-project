@@ -1,0 +1,5 @@
+My name is Xavi.
+I am learning how to use Git for version control
+and GitHub for hosting and sharing my projects.
+
+Make sure you save all three files.
