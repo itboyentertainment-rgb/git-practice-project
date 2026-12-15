@@ -1,10 +1,11 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
+    background-color: #0bea2d;
     text-align: center;
     padding: 40px;
 }
 
 h1 {
-    color: blue;
+    border: dotted 5px #da0aa6
+    color: green:#0bea2d;
 }
