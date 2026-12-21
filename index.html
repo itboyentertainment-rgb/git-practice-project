@@ -2,14 +2,54 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Git Practice</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xavi's Personal Profile</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome to My First Git Project</h1>
-    <p>I am learning Git and GitHub.</p>
-    <h2>My Git Learning Journey</h2>
-<p>I can now track changes using Git!</p>
+    <header class="site-header">
+        <nav class="navigation" aria-label="Main navigation">
+            <a class="logo" href="#top">Xavi</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#profile">Profile</a>
+            </div>
+        </nav>
+    </header>
 
+    <main id="top">
+        <section class="hero" aria-labelledby="page-title">
+            <p class="eyebrow">Personal Profile</p>
+            <h1 id="page-title">Hello, I'm Xavi.</h1>
+            <p class="intro">
+                I am learning Git and GitHub and building practical skills in
+                version control and project collaboration.
+            </p>
+            <a class="button" href="#profile">View my profile</a>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About Me</h2>
+            <p>
+                I enjoy learning how tools help organize, track, and share projects.
+                This profile is part of my journey toward becoming more confident
+                with Git, GitHub, and web development.
+            </p>
+        </section>
+
+        <section id="profile" class="profile-section">
+            <h2>Profile</h2>
+            <div class="profile-card">
+                <h3>Xavi</h3>
+                <p><strong>Currently learning:</strong> Git and GitHub</p>
+                <p><strong>Focus:</strong> Version control and web projects</p>
+                <p><strong>Goal:</strong> Build useful projects and share them confidently.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Xavi. Personal profile project.</p>
+    </footer>
 </body>
 </html>

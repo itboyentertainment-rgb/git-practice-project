@@ -1,5 +1,8 @@
-My name is Xavi.
-I am learning how to use Git for version control
-and GitHub for hosting and sharing my projects.
+Purpose
+This project is a beginner-friendly personal profile webpage created to practice
+Git, GitHub, HTML, and CSS.
 
-Make sure you save all three files.
+Webpage Summary
+The webpage introduces Xavi and includes a short bio, an about section, and a
+profile section with current learning goals and areas of focus. It also includes
+simple navigation links to move between sections.

@@ -1,11 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #0bea2d;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #263238;
+    background-color: #f4f7f9;
+}
+
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dce5ea;
+}
+
+.navigation {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navigation a {
+    color: #263238;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    color: #2c7a7b;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.hero {
+    margin: 32px 24px;
+    padding: 72px 48px;
+    background-color: #ffffff;
+    border-radius: 10px;
     text-align: center;
-    padding: 40px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #2c7a7b;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
 }
 
 h1 {
-    border: dotted 5px #da0aa6
-    color: green:#0bea2d;
+    margin: 0 0 16px;
+    color: #1f2933;
+    font-size: 2.5rem;
+}
+
+h2 {
+    margin-top: 0;
+    color: #1f2933;
+}
+
+.intro {
+    max-width: 620px;
+    margin: 0 auto 28px;
+    font-size: 1.1rem;
+    color: #52616b;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 5px;
+    background-color: #2c7a7b;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #235f60;
+}
+
+.content-section,
+.profile-section {
+    margin: 32px 24px;
+    padding: 32px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+.profile-card {
+    padding: 24px;
+    border-left: 4px solid #2c7a7b;
+    background-color: #eef5f5;
+}
+
+.profile-card h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.profile-card p:last-child {
+    margin-bottom: 0;
+}
+
+footer {
+    margin-top: 48px;
+    padding: 20px 24px;
+    background-color: #263238;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .navigation {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 48px 24px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
 }
